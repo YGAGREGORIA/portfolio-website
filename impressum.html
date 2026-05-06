@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="shortcut icon" href="favicon.png">
+  <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="vendor/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="vendor/fonts/lato/lato.css">
+  <link rel="stylesheet" href="style.css">
+  <title>Impressum — Yga Gregoria</title>
+</head>
+<body>
+
+<div id="nav-placeholder"></div>
+
+<section class="container py-5" style="max-width: 760px; padding-top: 6rem !important;">
+
+  <h1 class="page-title mb-5">Impressum</h1>
+
+  <p style="font-weight:300; line-height:1.8;">
+    Iga Gregorkiewicz<br>
+    Freiberufliche Web Designerin &amp; Entwicklerin<br>
+    Letteallee 91<br>
+    13409 Berlin<br>
+    Deutschland
+  </p>
+
+  <h2 class="page-title mt-5 mb-3">Kontakt</h2>
+  <p style="font-weight:300; line-height:1.8;">
+    Telefon: +49 157 87131868<br>
+    E-Mail: <a href="mailto:contact@ygagregoria.com">contact@ygagregoria.com</a>
+  </p>
+
+  <h2 class="page-title mt-5 mb-3">EU-Streitschlichtung</h2>
+  <p style="font-weight:300; line-height:1.8;">
+    Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit:
+    <a href="https://ec.europa.eu/consumers/odr/" target="_blank" rel="noopener">https://ec.europa.eu/consumers/odr/</a>.<br>
+    Unsere E-Mail-Adresse finden Sie oben im Impressum.
+  </p>
+
+  <h2 class="page-title mt-5 mb-3">Verbraucherstreitbeilegung / Universalschlichtungsstelle</h2>
+  <p style="font-weight:300; line-height:1.8;">
+    Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.
+  </p>
+
+  <p class="mt-5" style="font-weight:300; font-size:.85rem; color:#999;">
+    Angaben gemäß § 5 DDG (Digitale-Dienste-Gesetz)
+  </p>
+
+</section>
+
+<a href="#" class="scroll-top"><i class="fa fa-chevron-up"></i></a>
+<div id="footer-placeholder"></div>
+
+<script src="js/components.js?v=2"></script>
+<script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+<script>
+  const btn = document.querySelector('.scroll-top');
+  window.addEventListener('scroll', () => btn.classList.toggle('visible', scrollY > 300));
+  btn.addEventListener('click', e => { e.preventDefault(); window.scrollTo({top:0,behavior:'smooth'}); });
+</script>
+</body>
+</html>

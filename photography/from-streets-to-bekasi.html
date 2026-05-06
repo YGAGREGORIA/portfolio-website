@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="shortcut icon" href="../favicon.png">
+  <link rel="stylesheet" href="../vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="../vendor/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="../vendor/fonts/lato/lato.css">
+  <link rel="stylesheet" href="../style.css">
+  <title>From streets to Bekasi — Yga Gregoria</title>
+</head>
+<body>
+
+<div id="nav-placeholder"></div>
+
+<div class="gallery-hero" style="background-image:url('../img/fromstreettobekasi%20%282%20von%2013%29.jpg')">
+  <a href="#gallery" class="hero-scroll"><i class="fa fa-chevron-down"></i></a>
+</div>
+
+<div id="gallery">
+  <div class="gallery-section"><div class="container"><img src="../img/bekasi%20%281%20von%2013%29.jpg" class="img-fluid" alt=""></div></div>
+  <div class="gallery-section"><div class="container"><img src="../img/bekasi%20%282%20von%2013%29.jpg" class="img-fluid" alt=""></div></div>
+  <div class="gallery-section"><div class="container"><img src="../img/fromstreettobekasi%20%283%20von%2013%29.jpg" class="img-fluid" alt=""></div></div>
+  <div class="gallery-section"><div class="container"><img src="../img/bekasi%20%284%20von%2013%29.jpg" class="img-fluid" alt=""></div></div>
+  <div class="gallery-section"><div class="container"><img src="../img/bekasi%20%285%20von%2013%29.jpg" class="img-fluid" alt=""></div></div>
+  <div class="gallery-section"><div class="container"><img src="../img/bekasi%20%286%20von%2013%29.jpg" class="img-fluid" alt=""></div></div>
+  <div class="gallery-section"><div class="container"><img src="../img/bekasi%20%287%20von%2013%29.jpg" class="img-fluid" alt=""></div></div>
+  <div class="gallery-section"><div class="container"><img src="../img/bekasi%20%288%20von%2013%29.jpg" class="img-fluid" alt=""></div></div>
+  <div class="gallery-section"><div class="container"><img src="../img/fromstreettobekasi%20%289%20von%2013%29.jpg" class="img-fluid" alt=""></div></div>
+  <div class="gallery-section"><div class="container"><img src="../img/bekasi%20%2812%20von%2013%29.jpg" class="img-fluid" alt=""></div></div>
+  <div class="gallery-section"><div class="container"><img src="../img/bekasi%20%2813%20von%2013%29.jpg" class="img-fluid" alt=""></div></div>
+</div>
+
+<div class="project-nav">
+  <div class="container">
+    <div class="row text-center align-items-center">
+      <div class="col-4">
+        <a href="back-to-life.html"><img src="../img/bacltolife%20%288%20von%2010%29.jpg" class="project-thumb" alt="Back to life"></a>
+        <p><a href="back-to-life.html" class="project-nav-link">Back to life</a></p>
+      </div>
+      <div class="col-4">
+        <a href="../photography.html" class="project-nav-link">Back to works</a>
+      </div>
+      <div class="col-4">
+        <a href="it-lends-tself-to-ridicule.html"><img src="../img/ridicule%20%288%20von%2010%29.jpg" class="project-thumb" alt="It lends itself to ridicule"></a>
+        <p><a href="it-lends-tself-to-ridicule.html" class="project-nav-link">It lends itself to ridicule</a></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<a href="#" class="scroll-top"><i class="fa fa-chevron-up"></i></a>
+
+<div id="footer-placeholder"></div>
+
+<script>window.BASE_PATH = "../";</script>
+<script src="../js/components.js?v=2"></script>
+<script src="../vendor/bootstrap/bootstrap.bundle.min.js"></script>
+<script>
+  const btn = document.querySelector('.scroll-top');
+  window.addEventListener('scroll', () => btn.classList.toggle('visible', scrollY > 300));
+  btn.addEventListener('click', e => { e.preventDefault(); window.scrollTo({top:0,behavior:'smooth'}); });
+</script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="shortcut icon" href="../favicon.png">
+  <link rel="stylesheet" href="../vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="../vendor/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="../vendor/fonts/lato/lato.css">
+  <link rel="stylesheet" href="../style.css">
+  <title>Archinature — Yga Gregoria</title>
+</head>
+<body>
+
+<div id="nav-placeholder"></div>
+
+<div id="gallery">
+  <!-- 1: overlay (nature bg + architecture on top) -->
+  <div class="arch-section">
+    <img src="../img/atree%20%282%20von%204%29.jpg" class="arch-bg" alt="">
+    <img src="../img/streetview%20%282%20von%205%29.jpg" class="arch-overlay arch-left" alt="">
+  </div>
+  <!-- 2: white background -->
+  <div class="gallery-section"><div class="container"><img src="../img/streetview%20%284%20von%205%29.jpg" class="img-fluid" alt=""></div></div>
+  <!-- 3: overlay -->
+  <div class="arch-section">
+    <img src="../img/atree%20%283%20von%204%29.jpg" class="arch-bg" alt="">
+    <img src="../img/streetview%20%281%20von%205%29.jpg" class="arch-overlay arch-center" alt="">
+  </div>
+  <!-- 4: white background -->
+  <div class="gallery-section"><div class="container"><img src="../img/atree%20%281%20von%204%29.jpg" class="img-fluid" alt=""></div></div>
+  <!-- 5: overlay -->
+  <div class="arch-section">
+    <img src="../img/atree%20%284%20von%204%29.jpg" class="arch-bg" alt="">
+    <img src="../img/streetview%20%285%20von%205%29.jpg" class="arch-overlay arch-left" alt="">
+  </div>
+  <!-- 6: white background -->
+  <div class="gallery-section"><div class="container"><img src="../img/streetview%20%283%20von%205%29.jpg" class="img-fluid" alt=""></div></div>
+</div>
+
+<div class="project-nav">
+  <div class="container">
+    <div class="row text-center align-items-center">
+      <div class="col-4">
+        <a href="reflection.html"><img src="../img/reflection%20%281%20von%205%29.jpg" class="project-thumb" alt="Reflection"></a>
+        <p><a href="reflection.html" class="project-nav-link">Reflection</a></p>
+      </div>
+      <div class="col-4">
+        <a href="../photography.html" class="project-nav-link">Back to works</a>
+      </div>
+      <div class="col-4">
+        <a href="downview.html"><img src="../img/downview%20%282%20von%206%29.jpg" class="project-thumb" alt="Downview"></a>
+        <p><a href="downview.html" class="project-nav-link">Downview</a></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<a href="#" class="scroll-top"><i class="fa fa-chevron-up"></i></a>
+
+<div id="footer-placeholder"></div>
+
+<script>window.BASE_PATH = "../";</script>
+<script src="../js/components.js?v=2"></script>
+<script src="../vendor/bootstrap/bootstrap.bundle.min.js"></script>
+<script>
+  const btn = document.querySelector('.scroll-top');
+  window.addEventListener('scroll', () => btn.classList.toggle('visible', scrollY > 300));
+  btn.addEventListener('click', e => { e.preventDefault(); window.scrollTo({top:0,behavior:'smooth'}); });
+</script>
+</body>
+</html>
